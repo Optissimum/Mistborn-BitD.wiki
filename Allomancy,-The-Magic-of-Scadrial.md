@@ -9,8 +9,11 @@ The metals come in pairs: one metal is a periodic element, while the other is th
 The purity of the metal corresponds to its effectiveness and alloys require precise compound percentages for maximum power. Burning an impure alloy may cause sickness, while metals that are not Allomantically viable cannot be burned after being ingested.
 
 ### Game Mechanics
-Each player may choose be a Misting, and can choose 1 metal they can _burn_ to use in narrative. Create a 
-* Pick 
+Each player may choose be a Misting, and can choose 1 metal they can _burn_ to use in narrative. Create a clock with 3 slices, when you burn your metal, you gain +1d6 on the roll, progress your clock by one. You may also increase your loadout by 1 to gain 4 more slices.
+
+##### Maybe Rules?
+1. Cannot be used in conjunction with a Devils Bargain
+1. Take Stress
 
 ### Physical Metals
 #### Pewter [Internal]  [Pushing]
