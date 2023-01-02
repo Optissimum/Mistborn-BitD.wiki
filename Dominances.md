@@ -5,9 +5,9 @@ Dominances are the daughter-states of the Last Empire.
 ### Central Dominance
 #### Politics
 
-This dominance can be found in the center of the Final Empire, and holds the city of Luthadel, capital of the Final Empire. It was the most politically significant dominance in all the Final Empire. Although it was the smallest dominance in terms of land area, it was more populous then any other as well. The Great Houses all maintained noble keeps here to keep their fingers on the pulse of the empire; indeed, a keep in Luthadel qualifies a house as a Great House. Noble balls and other sources of intrigue kept the nobles entertained. This was the economic center of the Final Empire and fortunes were regularly won and lost through business dealings and backstabbing.
+This dominance can be found in the center of the Final Empire, and holds the city of Luthadel, capital of the Final Empire. It was the most politically significant dominance in all the Final Empire. Although it was the smallest dominance in terms of land area, it was more populous then any other as well. The Great Houses all maintained noble keeps here to keep their fingers on the pulse of the empire; indeed, a keep in Luthadel qualifies a house as a Great House. Noble balls and other sources of intrigue kept the nobles entertained. This was the economic center of the Final Empire and fortunes are regularly won and lost through business dealings and backstabbing.
 
-The Lord Ruler's influence was pervasive here. The obligators and Inquisitors of the Steel Ministry were never far away. They kept the nobles in line, witnessing contracts, both large and small. Luthadel, inside the Central Dominance, had a large underworld element which survives through theft and trickery, composed of both regular crews and illegal Allomancers. Large and violent mass executions served to remind both skaa and nobles alike that the Lord Ruler reigned supreme.
+The Lord Ruler's influence was pervasive here. The obligators and Inquisitors of the Steel Ministry are never far away. They kept the nobles in line, witnessing contracts, both large and small. Luthadel, inside the Central Dominance, had a large underworld element which survives through theft and trickery, composed of both regular crews and illegal Allomancers. Large and violent mass executions served to remind both skaa and nobles alike that the Lord Ruler reigned supreme.
 
 #### Geography
 The Central Dominance has normally mild winter, with no snow at all in some years. It was good for grazing land as well. The land under Luthadel was rich with metal, most notably tin and brass. Another interesting trait of the Central Dominance was the massive complexes of caves located within its borders; the dominance contains hundreds of cave systems. 
@@ -42,7 +42,7 @@ The streams and rivers of the Northern Dominance support both forests and farms.
 
 The Northern Dominance has coal mines in the area of Urteau.
 
-Urteau also had canals for streets which allowed for the easy transportation of goods. However when the canals were drained, Urteau became backwater and its trade influence diminished.
+Urteau also had canals for streets which allowed for the easy transportation of goods.
 
 ##### Notable Locations
 The regional capital of Urteau was a major economic center for the dominance.
