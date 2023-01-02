@@ -15,6 +15,8 @@ Each player may choose be a Misting, and can choose 1 metal they can _burn_ to u
 1. Cannot be used in conjunction with a Devils Bargain
 1. Take Stress
 
+_Note: the next section was referring to a Mistborn, so some sections may use multiple metals in some examples_
+
 ### Physical Metals
 #### Pewter [Internal]  [Pushing]
 Pewter has a very simple function: it increases the body’s strength. While burning pewter an Allomancer is stronger, faster, tougher, able to heal better and has her reflexes improved. Pewter lets an Allomancer shrug off injuries that should put her down for the count while burning the metal and actually makes her harder to damage period. Bones become tougher to break, skin harder to cut, muscles harder to tear. It makes the body more resistant to extreme temperatures, speeds up healing if burned constantly and can let an Allomancer function for literally days with no sleep.  
