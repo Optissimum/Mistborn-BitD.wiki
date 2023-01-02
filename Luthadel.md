@@ -13,5 +13,21 @@ With such distinctive class divides, the ways of life for both are vastly differ
 
 The nobility, by contrast, live their lives in excess. Their dresses and suits are expected to stay free from soot. There is music, dancing, and reading. Every night, one of the noble families throws a ball. Of course, the balls are also a place for constant political maneuvering. All nobles are usually wrapped up in some scheme or another. The more powerful Houses use the women of the lesser Houses, and the women of the lesser Houses are supposed to be proud at being used at all.
 
-
 _Pulled from Katie Bachelder_
+
+## The Noble Houses
+
+Noble Houses are of 2 groups: Great Houses and Minor Houses. This distinction is about who has the most wealth and power, and who is chasing the coattails of the a greater house. 
+
+Currently, there are 10 Great Houses, listed below ranking in power and influence:
+1. House Venture
+1. House Hasting
+1. House Elariel
+1. House Tekiel
+1. House Lekal
+1. House Erikeller
+1. House Erikell
+1. House Haught
+1. House Urbain
+1. House Buvidas
+
