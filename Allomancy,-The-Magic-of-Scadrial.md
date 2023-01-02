@@ -40,7 +40,7 @@ Iron pretty much works identically to steel, except it Pulls the metals towards 
 
 ### Mental Metals
 #### Bronze [Internal]  [Pushing]
-Bronze has a very simple power: it grants the ability to sense Allomancy in use. A skilled bronze-user can easily pinpoint the direction of someone using Allomancy as well as what type of metal(s) they’re using and with how much power. An Allomancer’s strength in bronze has been increased by the Hemalurgic spike she wears as an earring and she can more easily discern and pinpoint metals as well as pierce copperclouds. 
+Bronze has a very simple power: it grants the ability to sense Allomancy in use. A skilled bronze-user can easily pinpoint the direction of someone using Allomancy as well as what type of metal(s) they’re using and with how much power. 
   
 #### Copper [Internal]  [Pulling]
 Copper blocks the effects of other Mental metals. When burning this metal it creates a field around the Allomancer and others around her called a coppercloud that protects them from Mental effects. 
