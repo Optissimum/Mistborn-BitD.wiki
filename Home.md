@@ -1,1 +1,1 @@
-Welcome to the Mistborn-BitD wiki!
+Welcome to Scadrial, land of The Last Empire. For a thousand years the ash fell and no flowers bloomed. For a thousand years the Skaa slaved in misery and lived in fear. For a thousand years the Lord Ruler, the "Sliver of Infinity," reigned with absolute power and ultimate terror, divinely invincible. For a thousand years the Mists appear every night, stealing away those engulfed within.
