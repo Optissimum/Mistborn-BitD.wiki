@@ -1,12 +1,16 @@
 ## The Magic of Scadrial
 
-On the planet of Scadrial, there are two types of people who can use Allomancy: Mistborn and Mistings. A Misting can only burn one specific metal, while the much rarer Mistborn have access to all metals. Allomancy is a spiritually hereditary trait, that does not follow the same principles of dominant and recessive physical genetics, and one must Snap for the latent ability to activate. Snapping commonly occurs when a Misting or Mistborn undergoes heavy stress and pain, often in a near-death situation, causing them to trigger latent Allomantic abilities. Almost all Allomancers are from Noble Houses, and their ability is kept secret, often training privately, as the reveal can give them the upper hand when needed most. Allomancers can be found amongst the Skaa as well, but are less so in numbers as it is illegal for a Skaa to possess these abilities.
+On the planet of Scadrial, there are two types of people who can use Allomancy: Mistborn and Mistings. A Misting can only burn one specific metal, while the much rarer Mistborn have access to all metals. Allomancy is a spiritually hereditary trait, that does not follow the same principles of dominant and recessive physical genetics, and one must Snap for the latent ability to activate. Snapping commonly occurs when a Misting or Mistborn undergoes heavy stress and pain, often in a near-death situation, causing them to trigger latent Allomantic abilities. Almost all Allomancers are from Noble Houses, and their ability is kept secret, often training privately, as the reveal can give them the upper hand when needed most. Allomancers can be found amongst the Skaa as well, but are less so in numbers as it is illegal for a Skaa to possess these abilities. 
 
 To use Allomancy, one must consume metal shaan Allomancerg of the appropriate alloy and "burn" it, wherein their body metabolizes the metal, channelling the magic.
 
 The metals come in pairs: one metal is a periodic element, while the other is the alloy of that base metal. These pairs have complementary effects. Each elemental metal is classified as a "Pulling" ability, whereas each alloy is classified as a "Pushing" ability. In addition to Pulling and Pushing classifications, there are external and internal metals. External powers influence things outside an Allomancer's body, while internal powers influence the Allomancer. 
 
 The purity of the metal corresponds to its effectiveness and alloys require precise compound percentages for maximum power. Burning an impure alloy may cause sickness, while metals that are not Allomantically viable cannot be burned after being ingested.
+
+### Game Mechanics
+Each player may choose be a Misting, and can choose 1 metal they can _burn_ to use in narrative. Create a 
+* Pick 
 
 ### Physical Metals
 #### Pewter [Internal]  [Pushing]
@@ -40,4 +44,4 @@ Copper blocks the effects of other Mental metals. When burning this metal it cre
 Zinc grants the power to enflame, or Riot, a person’s emotions. When burning zinc, an Allomancer can focus on a particular emotion and cause one or more people to feel it more intensely. One important note about this metal is that an Allomancer cannot create emotions, nor can she control how the person reacts to it. One person haan Allomancerg fear Rioted might run away while another might attack that much more viciously. Zinc can be resisted by those with enough mental strength and can be blocked off like any other mind magic.  
   
 #### Brass [External]  [Pulling]
-The opposite of zinc, brass mutes or Soothes emotions but otherwise works identically to its paired metal. Like above, an Allomancer cannot control how a person reacts to the emotion being drawn away. 
+The opposite of zinc, brass mutes or Soothes emotions but otherwise works identically to its paired metal. Like above, an Allomancer cannot control how a person reacts to the emotion being drawn away[.](https://doomedtheworld.livejournal.com/870.html) 
