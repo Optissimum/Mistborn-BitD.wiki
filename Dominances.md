@@ -1,4 +1,7 @@
 ## Dominances
+
+Dominances are the daughter-states of the Last Empire.
+
 ### Central Dominance
 #### Politics
 
