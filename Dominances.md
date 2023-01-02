@@ -59,9 +59,9 @@ Gold is mined in the Eastern Dominance
 ### Western Dominance
 Capital: Tremredare, and later Fadrex City. It also contained Chardees, Chakath, and Mantiz.
 
-### Politics
+#### Politics
 Fadrex City became the capital of the Dominance after the Collapse since it was more defensible than Tremredare, originally under king Ashweather Cett. Aradan Yomen, previously the leading obligator of the area, eventually became king of the Western Dominance, still ruling from Fadrex City. 
-GeographyEdit
+#### Geography
 
 The ashmounts Morag and Torinost are located here.
 
