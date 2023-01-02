@@ -1,4 +1,4 @@
-# Luthadel 
+# Luthadel, Capital of the Last Empire
 
 ### Society 
 Society is divided into two groups: nobility and “skaa,” the latter of which is the peasant population. Whether or not the skaa are a completely different breed of human winds up being something of a philosophical debate. As a result of their supposed differences, skaa are treated terribly, underfed, overworked, and subject to the whims of nobility. 
